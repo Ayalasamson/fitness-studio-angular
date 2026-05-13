@@ -1,0 +1,59 @@
+<h2 mat-dialog-title>נרשמת חדשה</h2>
+<mat-dialog-content [formGroup]="enrolleeForm">
+    <mat-form-field appearance="outline" class="full-width">
+        <mat-label>שם פרטי</mat-label>
+        <input matInput formControlName="firstName" appEmptyFieldHighlight>
+        <mat-error *ngIf="enrolleeForm.get('firstName')?.invalid && enrolleeForm.get('firstName')?.touched">
+            שם פרטי חובה
+        </mat-error>
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" class="full-width">
+        <mat-label>שם משפחה</mat-label>
+        <input matInput formControlName="lastName" appEmptyFieldHighlight>
+        <mat-error *ngIf="enrolleeForm.get('lastName')?.invalid && enrolleeForm.get('lastName')?.touched">
+            שם משפחה חובה
+        </mat-error>
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" class="full-width">
+        <mat-label>טלפון</mat-label>
+        <input matInput formControlName="phone" appEmptyFieldHighlight>
+        <mat-error *ngIf="enrolleeForm.get('phone')?.invalid && enrolleeForm.get('phone')?.touched">
+            טלפון תקין חובה
+        </mat-error>
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" class="full-width">
+        <mat-label>מספר זהות</mat-label>
+        <input matInput formControlName="idNumber" appEmptyFieldHighlight>
+        <mat-error *ngIf="enrolleeForm.get('idNumber')?.invalid && enrolleeForm.get('idNumber')?.touched">
+            מספר זהות חובה
+        </mat-error>
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" class="full-width">
+        <mat-label>שיעור</mat-label>
+        <mat-select formControlName="lesson" appEmptyFieldHighlight>
+            <mat-option *ngFor="let lesson of lessons" [value]="lesson">{{ lesson }}</mat-option>
+        </mat-select>
+        <mat-error *ngIf="enrolleeForm.get('lesson')?.invalid && enrolleeForm.get('lesson')?.touched">
+            יש לבחור שיעור
+        </mat-error>
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" class="full-width">
+        <mat-label>מחיר</mat-label>
+        <input matInput type="number" formControlName="price" appEmptyFieldHighlight>
+        <mat-error *ngIf="enrolleeForm.get('price')?.invalid && enrolleeForm.get('price')?.touched">
+            מחיר תקין חובה
+        </mat-error>
+    </mat-form-field>
+
+    <mat-checkbox formControlName="paid">שולם</mat-checkbox>
+</mat-dialog-content>
+
+<mat-dialog-actions align="end">
+    <button mat-button (click)="cancel()">ביטול</button>
+    <button mat-raised-button color="primary" (click)="save()">שמור</button>
+</mat-dialog-actions>

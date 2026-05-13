@@ -1,0 +1,39 @@
+@import "~@angular/material/prebuilt-themes/indigo-pink.css";
+@import "~ag-grid-community/styles/ag-grid.css";
+@import "~ag-grid-community/styles/ag-theme-alpine.css";
+
+/* You can add global styles to this file, and also import other style files */
+html,
+body {
+    height: 100%;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Roboto, "Helvetica Neue", sans-serif;
+    color: #1f2937;
+    background: radial-gradient(circle at top left, rgba(79, 70, 229, 0.12), transparent 28%),
+        radial-gradient(circle at bottom right, rgba(16, 185, 129, 0.15), transparent 30%),
+        #f3f5f7;
+}
+
+button.mat-stroked-button,
+button.mat-raised-button {
+    letter-spacing: 0.02em;
+}
+
+.mat-card,
+.mat-dialog-container,
+.ag-theme-alpine {
+    border-radius: 18px;
+}
+
+h2 {
+    margin: 0;
+}

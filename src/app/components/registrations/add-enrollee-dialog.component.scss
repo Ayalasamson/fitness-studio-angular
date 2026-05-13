@@ -1,0 +1,26 @@
+.full-width {
+    width: 100%;
+    margin-bottom: 18px;
+}
+
+mat-dialog-content {
+    display: grid;
+    gap: 16px;
+    padding-top: 8px;
+}
+
+mat-checkbox {
+    margin-top: 8px;
+}
+
+mat-dialog-actions {
+    margin-top: 16px;
+}
+
+mat-form-field {
+    width: 100%;
+}
+
+button.mat-raised-button {
+    min-width: 120px;
+}

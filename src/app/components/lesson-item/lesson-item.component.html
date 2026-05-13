@@ -1,0 +1,14 @@
+<mat-card [class.started]="isStarted">
+    <mat-card-header>
+        <mat-card-title>{{ lesson.name }}</mat-card-title>
+    </mat-card-header>
+    <mat-card-content>
+        <p><strong>מורה:</strong> {{ lesson.teacher }}</p>
+        <p><strong>מספר מפגשים:</strong> {{ lesson.meetings }}</p>
+        <p><strong>תאריך התחלה:</strong> {{ lesson.startDate | date:'dd/MM/yyyy' }}</p>
+        <p><strong>מחיר:</strong> ₪{{ lesson.price }}</p>
+        <p><strong>יום:</strong> {{ lesson.day }}</p>
+        <p><strong>שעה:</strong> {{ lesson.time }}</p>
+        <p *ngIf="isFullGroup" class="full-group">קבוצה מלאה</p>
+    </mat-card-content>
+</mat-card>

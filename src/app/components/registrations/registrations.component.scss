@@ -1,0 +1,56 @@
+.registrations-container {
+    padding: 4px;
+}
+
+.registrations-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.registrations-header h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+.registrations-grid {
+    width: 100%;
+    min-height: 620px;
+    padding: 20px;
+    background: white;
+    border-radius: 24px;
+    box-shadow: 0 26px 60px rgba(15, 23, 42, 0.08);
+}
+
+.unpaid-row {
+    background-color: #fff1f0 !important;
+}
+
+.details-button {
+    padding: 8px 14px;
+    color: #1d4ed8;
+    background: transparent;
+    border: 1px solid #1d4ed8;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.details-button:hover {
+    background-color: rgba(29, 78, 216, 0.08);
+}
+
+@media (max-width: 780px) {
+    .registrations-header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .registrations-header button {
+        width: 100%;
+    }
+}

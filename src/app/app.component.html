@@ -1,0 +1,14 @@
+<mat-toolbar color="primary" *ngIf="authService.isAuthenticated()" class="main-toolbar">
+    <div class="toolbar-left">
+        <span class="toolbar-title">Fitness Studio Management</span>
+        <span class="toolbar-subtitle" *ngIf="authService.getCurrentUser()">
+            {{ authService.getCurrentUser()?.role === 'Teacher' ? 'מורה' : 'מזכירה' }}: {{
+            authService.getCurrentUser()?.username }}
+        </span>
+    </div>
+    <span class="spacer"></span>
+    <button mat-stroked-button color="accent" (click)="logout()">Logout</button>
+</mat-toolbar>
+<div class="app-content">
+    <router-outlet></router-outlet>
+</div>

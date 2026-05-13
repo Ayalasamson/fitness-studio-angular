@@ -1,0 +1,13 @@
+<div class="registrations-container">
+    <div class="registrations-header">
+        <h2>נרשמות לשיעורים</h2>
+        <button mat-raised-button color="primary" (click)="addNewEnrollee()">נרשמת חדשה</button>
+    </div>
+
+    <div class="ag-theme-alpine registrations-grid">
+        <ag-grid-angular style="width: 100%; height: 600px;" class="ag-theme-alpine" [rowData]="rowData"
+            [columnDefs]="columnDefs" [defaultColDef]="defaultColDef" [rowClassRules]="rowClassRules"
+            (cellClicked)="onCellClicked($event)" (gridReady)="onGridReady($event)">
+        </ag-grid-angular>
+    </div>
+</div>
